@@ -25,6 +25,21 @@ permalink: /
   </figure>
 </section>
 
+<section markdown="0" class="section-block latest-news" aria-labelledby="updates-heading">
+  <div class="section-heading">
+    <div><p class="eyebrow">Recently</p><h2 class="section-label" id="updates-heading">Updates</h2></div>
+    <a class="text-link" href="{{ '/allnews.html' | relative_url }}">News archive <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="news-list">
+    {% for article in site.data.news limit:5 %}
+    <article class="news-item">
+      <time datetime="{{ article.date | date: '%Y-%m-%d' }}">{{ article.date }}</time>
+      <p>{{ article.headline }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
 <section markdown="0" class="section-block research-overview" aria-labelledby="research-heading">
   <div class="section-heading">
     <div><p class="eyebrow">Research agenda</p><h2 class="section-label" id="research-heading">From learning to self-evolution.</h2></div>
@@ -50,21 +65,6 @@ permalink: /
   </div>
   {% include spotlight-projects.html %}
   <p class="metrics-note">Citation and star counts checked <time datetime="2026-11-04">Nov 4, 2026</time>.</p>
-</section>
-
-<section markdown="0" class="section-block latest-news" aria-labelledby="updates-heading">
-  <div class="section-heading">
-    <div><p class="eyebrow">Recently</p><h2 class="section-label" id="updates-heading">Updates</h2></div>
-    <a class="text-link" href="{{ '/allnews.html' | relative_url }}">News archive <span aria-hidden="true">↗</span></a>
-  </div>
-  <div class="news-list">
-    {% for article in site.data.news limit:5 %}
-    <article class="news-item">
-      <time datetime="{{ article.date | date: '%Y-%m-%d' }}">{{ article.date }}</time>
-      <p>{{ article.headline }}</p>
-    </article>
-    {% endfor %}
-  </div>
 </section>
 
 <section markdown="0" class="section-block background-block" id="background" aria-labelledby="background-heading">
