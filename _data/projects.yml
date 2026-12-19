@@ -56,9 +56,9 @@
   area: agents
   featured: true
   impact:
-    checked: '2026-11-04'
-    citations: 14
-    citations_display: '14'
+    checked: '2026-12-19'
+    citations: 31
+    citations_display: '31'
     scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CvtODukAAAAJ&pagesize=100&citation_for_view=CvtODukAAAAJ:F9fV5C73w3QC
     stars: 138
     stars_display: '138'
@@ -111,9 +111,9 @@
   area: agents
   featured: true
   impact:
-    checked: '2026-11-04'
-    citations: 95
-    citations_display: '95'
+    checked: '2026-12-19'
+    citations: 120
+    citations_display: '120'
     scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CvtODukAAAAJ&pagesize=100&citation_for_view=CvtODukAAAAJ:9c2xU6iGI7YC
     stars: 1149
     stars_display: '1,149'
@@ -228,9 +228,9 @@
   area: agents
   featured: false
   impact:
-    checked: '2026-11-04'
-    citations: 21
-    citations_display: '21'
+    checked: '2026-12-19'
+    citations: 24
+    citations_display: '24'
     scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CvtODukAAAAJ&pagesize=100&citation_for_view=CvtODukAAAAJ:yFnVuubrUp4C
     stars: 149
     stars_display: '149'
@@ -274,9 +274,9 @@
   featured: true
   name: Multi-Agent Debate
   impact:
-    checked: '2026-11-04'
-    citations: 1815
-    citations_display: 1,815
+    checked: '2026-12-19'
+    citations: 1993
+    citations_display: '1,993'
     scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CvtODukAAAAJ&pagesize=100&citation_for_view=CvtODukAAAAJ:ZfRJV9d4-WMC
     stars: 627
     stars_display: '627'
@@ -365,9 +365,9 @@
   area: reasoning
   featured: true
   impact:
-    checked: '2026-11-04'
-    citations: 188
-    citations_display: '188'
+    checked: '2026-12-19'
+    citations: 195
+    citations_display: '195'
     scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CvtODukAAAAJ&pagesize=100&citation_for_view=CvtODukAAAAJ:z_wVstp3MssC
     stars: 139
     stars_display: '139'
@@ -420,9 +420,9 @@
   area: capabilities
   featured: false
   impact:
-    checked: '2026-11-04'
-    citations: 103
-    citations_display: '103'
+    checked: '2026-12-19'
+    citations: 113
+    citations_display: '113'
     scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CvtODukAAAAJ&pagesize=100&citation_for_view=CvtODukAAAAJ:ILKRHgRFtOwC
     stars: 73
     stars_display: '73'
@@ -455,9 +455,9 @@
   featured: false
   code: https://github.com/RobustNLP/CipherChat
   impact:
-    checked: '2026-11-04'
-    citations: 619
-    citations_display: '619'
+    checked: '2026-12-19'
+    citations: 652
+    citations_display: '652'
     scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CvtODukAAAAJ&pagesize=100&citation_for_view=CvtODukAAAAJ:j8SEvjWlNXcC
     stars: 625
     stars_display: '625'
@@ -477,9 +477,9 @@
   area: reasoning
   featured: false
   impact:
-    checked: '2026-11-04'
-    citations: 195
-    citations_display: '195'
+    checked: '2026-12-19'
+    citations: 210
+    citations_display: '210'
     scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CvtODukAAAAJ&pagesize=100&citation_for_view=CvtODukAAAAJ:fEOibwPWpKIC
     stars: 124
     stars_display: '124'
@@ -497,9 +497,9 @@
   area: reasoning
   featured: false
   impact:
-    checked: '2026-11-04'
-    citations: 103
-    citations_display: '103'
+    checked: '2026-12-19'
+    citations: 110
+    citations_display: '110'
     scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CvtODukAAAAJ&pagesize=100&citation_for_view=CvtODukAAAAJ:k8Z6L05lTy4C
   year: 2024
   status: published
@@ -515,9 +515,9 @@
   area: capabilities
   featured: false
   impact:
-    checked: '2026-11-04'
-    citations: 1546
-    citations_display: 1,546
+    checked: '2026-12-19'
+    citations: 1600
+    citations_display: '1,600'
     scholar_url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CvtODukAAAAJ&pagesize=100&citation_for_view=CvtODukAAAAJ:35r97b3x0nAC
     stars: 248
     stars_display: '248'

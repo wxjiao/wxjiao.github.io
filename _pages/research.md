@@ -13,7 +13,7 @@ permalink: /research/
   <nav class="research-index" aria-label="Research areas">
     {% for area in site.data.research_areas %}<a href="#{{ area.id }}" data-area="{{ area.id }}">{{ area.number }} &nbsp; {{ area.title }}</a>{% endfor %}
   </nav>
-  <p class="metrics-note">GitHub stars checked <time datetime="2026-12-19">Dec 19, 2026</time>. Google Scholar citations checked <time datetime="2026-11-04">Nov 4, 2026</time>. Select a count to view its source.</p>
+  <p class="metrics-note">GitHub stars checked <time datetime="2026-12-19">Dec 19, 2026</time>. Google Scholar citations checked <time datetime="2026-12-19">Dec 19, 2026</time>. Select a count to view its source.</p>
 </section>
 
 {% for area in site.data.research_areas %}
