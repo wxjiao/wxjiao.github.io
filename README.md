@@ -70,7 +70,8 @@ Research 的排序设置不影响首页。
 - `citations`：Google Scholar 引用数；`citations_display`：对应显示文字，可加千位分隔符。
 - `scholar_url`：该论文的 Scholar 条目链接。
 - `stars`：对应代码仓库的 Star 数；`stars_display`：对应显示文字，可使用明确的缩写，如 `1.1k`。
-- `checked`：核对日期，格式为 `YYYY-MM-DD`。
+- `checked`：引用数核对日期，格式为 `YYYY-MM-DD`。
+- `stars_checked`：Star 数核对日期。未填写时沿用 `checked`。
 
 这些数字是**手动核对的静态快照，不是实时计数**。刷新时须同步核对数值、显示文字、来源链接和日期，
 并更新 `_pages/home.md`、`_pages/research.md` 中可见的统计日期说明。

@@ -64,7 +64,7 @@ permalink: /
     <a class="text-link" href="{{ '/research/' | relative_url }}">All research <span aria-hidden="true">↗</span></a>
   </div>
   {% include spotlight-projects.html %}
-  <p class="metrics-note">Citation and star counts checked <time datetime="2026-11-04">Nov 4, 2026</time>.</p>
+  <p class="metrics-note">GitHub stars checked <time datetime="2026-12-19">Dec 19, 2026</time>. Google Scholar citations checked <time datetime="2026-12-19">Dec 19, 2026</time>.</p>
 </section>
 
 <section markdown="0" class="section-block background-block" id="background" aria-labelledby="background-heading">
