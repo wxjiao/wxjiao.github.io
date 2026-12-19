@@ -6,7 +6,8 @@
   </a>
   {% endif %}
   {% if include.project.impact.stars %}
-  <a class="metric-badge metric-stars" href="{{ include.project.code }}/stargazers" title="GitHub stars, checked {{ include.project.impact.checked }}" aria-label="{{ include.project.title | escape }}: {{ include.project.impact.stars }} GitHub stars, checked {{ include.project.impact.checked }}">
+  {% assign stars_checked = include.project.impact.stars_checked | default: include.project.impact.checked %}
+  <a class="metric-badge metric-stars" href="{{ include.project.code }}/stargazers" title="GitHub stars, checked {{ stars_checked }}" aria-label="{{ include.project.title | escape }}: {{ include.project.impact.stars }} GitHub stars, checked {{ stars_checked }}">
     <span><span aria-hidden="true">★</span> GitHub stars</span><strong>{{ include.project.impact.stars_display }}</strong>
   </a>
   {% endif %}
